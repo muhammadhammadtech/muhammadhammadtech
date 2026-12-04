@@ -147,7 +147,6 @@ A collection of hands-on labs and engineering experiments focused on Cloud, DevO
 - ☸️ 100+ Hands-on Labs Across AWS, Kubernetes & Linux
 - 📱 Published Android App on Google Play
 - 🚀 Built Multiple Production-Ready Cloud & DevOps Projects
-- 🌍 Delivered 100+ Client Projects Across Multiple Domains
 
 <br>
 
